@@ -1,0 +1,8 @@
+../Core/Src/main.c:56:23:f32_to_q31	1
+../Core/Src/main.c:67:21:cordic_q31_cosf	1
+../Core/Src/main.c:101:21:cordic_q31_sinf	1
+../Core/Src/main.c:147:5:main	2
+../Core/Src/main.c:209:6:SystemClock_Config	4
+../Core/Src/main.c:260:13:MX_CORDIC_Init	2
+../Core/Src/main.c:287:6:MPU_Config	1
+../Core/Src/main.c:318:6:Error_Handler	1
